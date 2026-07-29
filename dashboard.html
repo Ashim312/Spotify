@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    background: #0b0b0b;
+    color: #1ed760;
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+button {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #ff4d4d;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body onload="checkAuth()">
+
+<h1>Welcome to Dashboard 🎉</h1>
+<button onclick="logout()">Logout</button>
+
+<script src="auth.js"></script>
+</body>
+</html>

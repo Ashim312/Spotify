@@ -1,0 +1,339 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+body{
+    background-color: rgb(204, 212, 189);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    font-family: 'Ubuntu', sans-serif;
+    position: sticky;
+    top: 0;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    height: 70px;
+    background-color: black;
+    color: white;
+    width: 100%;
+    font-size: 1.2rem;
+}
+
+nav ul li{
+    margin: 0 12px;
+}
+
+#brand img{
+    width: 44px;
+    padding: 0 2px;
+}
+
+#brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.8rem;
+}
+
+.navItem {
+    opacity: 1;
+    transition: font-size 0.6s ease-in 0.02s;
+}
+
+.navItem:hover {
+    opacity: 0.85;
+    font-size: 1.3rem;
+    border: 1px solid rgb(124, 171, 178);
+    border-radius: 7px;
+    color: rgb(85, 201, 85);
+}
+
+#brand:hover {
+    opacity: 0.85;
+    font-size: 1.9rem;
+    border: 1px solid rgb(124, 171, 178);
+    border-radius: 7px;
+    color: rgb(85, 201, 85);
+}
+
+.about {
+    display: none;
+}
+
+.about ul {
+    font-size: 0.9rem;
+    background-color: rgb(52, 51, 51);
+    height: 40px;
+    border-radius: 10px;
+}
+#aboutUs:hover .about {
+    display: block;
+    position: absolute;
+    margin-top: 4px;
+}
+.nav-search {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #1f1f1f;
+    font-size: 1.6rem;
+    border: 0.4px solid #b3b3b3;
+    border-radius: 7px;
+    padding-left: 3px;
+}
+
+.nav-search:hover {
+    border: 2px solid orange;
+    cursor: pointer;
+ }
+
+
+#searchInput {
+    width: 44vw;
+    height: 40px;
+    background-color: #1f1f1f;
+    font-size: 1rem;
+    color: aliceblue;
+    font-style:italic;
+    border: none;
+}
+.log {
+    height: 30px;
+    background-color: white;
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.log a {
+    text-decoration: none;
+}
+.songList{
+    min-height: 70vh;
+    background-color: black;
+    color: white;
+    font-family: 'Varela Round', sans-serif;
+    margin: 23px auto;
+    width: 82%;
+    border-radius: 12px;
+    padding-top: 20px;
+    padding-left: 30px;
+    background-image: url('image1.png');
+}
+
+.songItemContainer{
+    font-family: 'Varela Round', sans-serif;
+    border-radius: 12px;
+    margin: 10px;
+    padding: 7px 0px;
+}
+
+.songItem{
+    height: 50px;
+    display: flex;
+    width: 42vw;
+    background-color: white;
+    color: black;
+    margin: 12.93px 0;
+    justify-content: space-between;
+    border-radius: 34px;
+    align-items: center;
+}
+
+.songItem img{
+    width: 43px;
+    margin: 0 23px;
+    border-radius: 34px;
+}
+
+.bottom{
+    position: sticky;
+    bottom: 0;
+    height: 130px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.icons{
+    margin-top: 14px; 
+}
+.icons i{
+    cursor: pointer;
+}
+
+#myProgressBar{
+    width: 80vw; 
+    cursor: pointer;
+}
+
+.timestamp{
+    margin: 0 23px;
+}
+
+.timestamp i{
+    cursor: pointer;
+}
+
+.songInfo{
+    position: absolute;
+    left: 10vw;
+    font-family: 'Varela Round', sans-serif;
+}
+
+.songInfo img{
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+
+@media only screen and (max-width: 1100px) {
+    body {
+      background-color: antiquewhite;
+    }
+  }
+
+  /* ADD */
+
+  .extra-controls {
+    position: absolute;
+    right: 8vw;
+}
+
+/* Responsive Navigation Bar */
+
+@media (max-width: 1238px) {
+
+    nav ul {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+        font-size: 1rem;
+    }
+
+    .brand {
+        font-size: 1.4rem;
+    }
+
+    .nav-search {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #searchInput {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .log {
+        margin-left: auto;
+        margin-top: 10px;
+    }
+}
+
+/* Responsive Main songList */
+
+@media (max-width: 900px) {
+
+    .songList {
+        width: 95%;
+        padding: 20px;
+        flex-direction: column;
+        background-size: cover;
+    }
+
+    .songList h1 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+}
+
+/* Song List – Mobile Friendly Rows */
+
+@media (max-width: 700px) {
+
+    .songItem {
+        height: auto;
+        padding: 10px;
+        flex-wrap: wrap;
+    }
+
+    .songItem img {
+        width: 35px;
+        margin: 0 10px;
+    }
+
+    .songName {
+        font-size: 0.95rem;
+        flex: 1;
+    }
+
+    .timestamp {
+        font-size: 0.85rem;
+    }
+}
+
+/* Bottom Player – Mobile Controls */
+
+@media (max-width: 1238px) {
+
+    .bottom {
+        height: auto;
+        padding: 10px;
+    }
+
+    #myProgressBar {
+        width: 90vw;
+    }
+
+    .icons i {
+        font-size: 1.8rem;
+        margin: 0 10px;
+    }
+
+    .songInfo {
+        position: static;
+        margin-top: 8px;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+
+    .extra-controls {
+        position: static;
+        margin-top: 8px;
+    }
+}
+
+/* Extra Small Devices (Phones < 480px) */
+
+@media (max-width: 480px) {
+
+    nav ul li {
+        font-size: 0.9rem;
+        margin: 6px;
+    }
+
+    .brand img {
+        width: 32px;
+    }
+
+    .icons i {
+        font-size: 1.5rem;
+    }
+
+    .songItem img {
+        display: none;
+    }
+}
